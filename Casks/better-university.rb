@@ -18,6 +18,7 @@ cask "better-university" do
   desc "Menu bar app that reads your college portal records on your own computer"
   homepage "https://github.com/Nawaab-Labs/university-social-apps"
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Better University.app"
