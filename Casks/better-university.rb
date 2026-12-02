@@ -1,14 +1,14 @@
 cask "better-university" do
-  version "0.1.0-test.8"
+  version "0.1.0-test.9"
 
   on_arm do
-    sha256 "6c46566787219da7e0d681c2c5533e78c149ac5472c7b8144b7fd23511905820"
+    sha256 "273fa7f923b7c54aa59f91c0fc47341a2d0f7bcc4479afe29eec7512ebcf30cb"
 
     url "https://github.com/Nawaab-Labs/university-social-apps/releases/download/desktop-v#{version}/Better-University-#{version}-mac-arm64.dmg",
         verified: "github.com/Nawaab-Labs/university-social-apps/"
   end
   on_intel do
-    sha256 "a2dfb2ca43329499a3572080f4131814422b86d992cb8c0313325df5495ea52b"
+    sha256 "0f8ba7c3e05d59967b8bb0230e450cc60cdb62f6e19d1c9eb28237d115cd2d93"
 
     url "https://github.com/Nawaab-Labs/university-social-apps/releases/download/desktop-v#{version}/Better-University-#{version}-mac-x64.dmg",
         verified: "github.com/Nawaab-Labs/university-social-apps/"
